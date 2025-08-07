@@ -1,0 +1,82 @@
+{"level":30,"time":"2025-08-06T14:36:34.161Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Listening on 127.0.0.1:58384"}
+(node:11729) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-08-06T14:36:35.215Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-08-06T14:36:35.957Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Adding browser to stack: chromium, version: 139.0.7258.5"}
+{"level":30,"time":"2025-08-06T14:36:35.959Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-08-06T14:36:35.958Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-08-06T14:36:35.979Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-08-06T14:36:35.979Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@5c4480031c055fb1d9ca89a80f8d4ac2\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=f8851f0e-87ea-471c-8d96-1f61039686ea\"}"}
+{"level":30,"time":"2025-08-06T14:36:36.010Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Setting default timeout for context context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc to 40000"}
+{"level":30,"time":"2025-08-06T14:36:36.010Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Changed active context: context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc"}
+{"level":30,"time":"2025-08-06T14:36:36.685Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Video path: undefined"}
+{"level":30,"time":"2025-08-06T14:36:36.685Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Changed active page"}
+{"level":30,"time":"2025-08-06T14:36:42.132Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method newPage"}
+{"level":30,"time":"2025-08-06T14:36:42.139Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:36:42.140Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"timeout: 10000 state: networkidle"}
+{"level":30,"time":"2025-08-06T14:36:42.142Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method WaitForPageLoadState"}
+{"level":30,"time":"2025-08-06T14:36:42.151Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:42.152Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-username in page."}
+{"level":30,"time":"2025-08-06T14:36:43.194Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:43.201Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:43.201Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-password in page."}
+{"level":30,"time":"2025-08-06T14:36:44.210Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:44.216Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:36:44.216Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=button-login in page."}
+{"level":30,"time":"2025-08-06T14:36:45.448Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:36:45.460Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:36:45.460Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=create-course-button in page."}
+{"level":30,"time":"2025-08-06T14:36:46.676Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:36:46.682Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:46.682Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-course-name in page."}
+{"level":30,"time":"2025-08-06T14:36:47.695Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:47.700Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:47.701Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=textarea-description in page."}
+{"level":30,"time":"2025-08-06T14:36:48.710Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:48.716Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:36:48.716Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=radio-course-Discussion in page."}
+{"level":30,"time":"2025-08-06T14:36:49.758Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:36:49.763Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method selectOption"}
+{"level":30,"time":"2025-08-06T14:36:49.764Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=select-location in page."}
+{"level":30,"time":"2025-08-06T14:36:50.796Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Option entries: 5"}
+{"level":30,"time":"2025-08-06T14:36:50.796Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method selectOption"}
+{"level":30,"time":"2025-08-06T14:36:50.796Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Selected entries: 1"}
+{"level":30,"time":"2025-08-06T14:36:50.801Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:50.801Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-date in page."}
+{"level":30,"time":"2025-08-06T14:36:51.809Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:51.814Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:51.814Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-time-start in page."}
+{"level":30,"time":"2025-08-06T14:36:52.820Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:52.825Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:52.825Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-time-end in page."}
+{"level":30,"time":"2025-08-06T14:36:53.831Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:53.835Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:53.835Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-teacher in page."}
+{"level":30,"time":"2025-08-06T14:36:54.843Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:54.848Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-contact-phone in page."}
+{"level":30,"time":"2025-08-06T14:36:54.848Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:55.855Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:55.860Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:55.860Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=input-contact-email in page."}
+{"level":30,"time":"2025-08-06T14:36:56.868Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method fillText"}
+{"level":30,"time":"2025-08-06T14:36:56.873Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method click"}
+{"level":30,"time":"2025-08-06T14:36:56.873Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Strict mode is enabled, find Locator with id=button-add-course in page."}
+{"level":30,"time":"2025-08-06T14:36:58.096Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method click"}
+{"level":30,"time":"2025-08-06T14:36:58.099Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.102Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.104Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.106Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.108Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.109Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.114Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.115Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.118Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Changed active context: context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc"}
+{"level":30,"time":"2025-08-06T14:36:58.118Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Changing current active page: page=d40ec968-e455-4c8c-927e-44a30e445fcb"}
+{"level":30,"time":"2025-08-06T14:36:58.118Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Changed active page"}
+{"level":30,"time":"2025-08-06T14:36:58.128Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-08-06T14:36:58.147Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Removed page=82689c01-1edd-49d1-8340-939ab23e80ef from context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc page stack"}
+{"level":30,"time":"2025-08-06T14:36:58.174Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-08-06T14:36:58.184Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:36:58.184Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-08-06T14:37:00.219Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-08-06T14:37:00.407Z","pid":11729,"hostname":"Muskaans-MacBook-Pro.local","msg":"End of node method closeAllBrowsers"}

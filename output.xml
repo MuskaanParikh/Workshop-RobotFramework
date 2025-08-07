@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.5 on darwin)" generated="2025-08-06T16:36:33.092998" rpa="false" schemaversion="5">
+<suite id="s1" name="Trainingapp.Ui" source="/Users/muskaanparikh/Documents/BIGNITED/WORKSHOP/ROBOTFRAMEWORK/assignment folder/tests/ui_tests/trainingapp.ui.robot">
+<test id="s1-t1" name="TEST CREATE COURSE" line="11">
+<kw name="Open TrainingApp in New Browser Window" owner="config" type="SETUP">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Setting up browser with Slowmo at ${slowMo}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2025-08-06T16:36:33.347425" elapsed="0.000552"/>
+</kw>
+<kw name="New Browser" owner="Browser">
+<msg time="2025-08-06T16:36:33.350046" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 1000.0, "timeout": 30000.0, "tracesDir": "/Users/muskaanparikh/Documents/BIGNITED/WORKSHOP/ROBOTFRAMEWORK/browser/traces/temp/dc9c6cf8-eb0c-4e6e-ae3c-1baea3544f11"}</msg>
+<msg time="2025-08-06T16:36:33.447446" level="INFO">Starting Browser process /Users/muskaanparikh/Documents/BIGNITED/WORKSHOP/ROBOTFRAMEWORK/assignment folder/.venv/lib/python3.13/site-packages/Browser/wrapper/index.js using at 127.0.0.1:58384</msg>
+<msg time="2025-08-06T16:36:35.960998" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":1000,"timeout":30000,"tracesDir":"/Users/muskaanparikh/Documents/BIGNITED/WORKSHOP/ROBOTFRAMEWORK/browser/traces/temp/dc9c6cf8-eb0c-4e6e-ae3c-1baea3544f11"}</msg>
+<arg>chromium</arg>
+<arg>headless=False</arg>
+<arg>timeout=30s</arg>
+<arg>slowMo=${slowMo}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2025-08-06T16:36:33.348744" elapsed="2.613062"/>
+</kw>
+<kw name="Set Browser Timeout" owner="Browser">
+<arg>timeout=40s</arg>
+<tag>Config</tag>
+<tag>Setter</tag>
+<doc>Sets the timeout used by most input and getter keywords.</doc>
+<status status="PASS" start="2025-08-06T16:36:35.962463" elapsed="0.011305"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2025-08-06T16:36:42.135049" level="INFO">Successfully initialized new page object and opened url: http://training-frontend-angular.s3-website-eu-west-1.amazonaws.com/</msg>
+<msg time="2025-08-06T16:36:42.135340" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<arg>${TRAINING_APP_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2025-08-06T16:36:35.974521" elapsed="6.161150"/>
+</kw>
+<kw name="Wait For Load State" owner="Browser">
+<msg time="2025-08-06T16:36:42.137098" level="INFO">Waiting page load to state to receive networkidle in 10000.0</msg>
+<msg time="2025-08-06T16:36:42.143845" level="INFO">Load state networkidle got in 10000</msg>
+<arg>networkidle</arg>
+<arg>timeout=10s</arg>
+<tag>PageContent</tag>
+<tag>Wait</tag>
+<doc>Waits that the page reaches the required load state.</doc>
+<status status="PASS" start="2025-08-06T16:36:42.136016" elapsed="0.008268"/>
+</kw>
+<arg>1</arg>
+<status status="PASS" start="2025-08-06T16:36:33.345975" elapsed="8.798664"/>
+</kw>
+<kw name="Login" owner="trainingapp_page">
+<kw name="Enter Username" owner="trainingapp_page">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:42.149024" level="INFO">Fills the text 'ara' in the given field.</msg>
+<arg>selector=${LOGIN_INPUT_USERNAME}</arg>
+<arg>txt=${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:42.148091" elapsed="1.048661"/>
+</kw>
+<arg>username=${username}</arg>
+<status status="PASS" start="2025-08-06T16:36:42.147296" elapsed="1.049831"/>
+</kw>
+<kw name="Enter Password" owner="trainingapp_page">
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:43.199271" level="INFO">Fills the text 'apa' in the given field.</msg>
+<arg>selector=${LOGIN_INPUT_PASSWORD}</arg>
+<arg>txt=${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:43.198418" elapsed="1.014100"/>
+</kw>
+<arg>password=${password}</arg>
+<status status="PASS" start="2025-08-06T16:36:43.197550" elapsed="1.015339"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-06T16:36:44.214286" level="INFO">Clicks the element 'id=button-login'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:44.213260" elapsed="1.236697"/>
+</kw>
+<status status="PASS" start="2025-08-06T16:36:42.145335" elapsed="3.304976"/>
+</kw>
+<kw name="Create Course" owner="trainingapp_page">
+<kw name="Click" owner="Browser">
+<msg time="2025-08-06T16:36:45.457852" level="INFO">Clicks the element 'id=create-course-button'.</msg>
+<arg>${OVERVIEW_CREATE_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:45.457053" elapsed="1.221559"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:46.680303" level="INFO">Fills the text 'RobotFramework' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_NAME}</arg>
+<arg>txt=${name}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:46.679076" elapsed="1.018605"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:47.699260" level="INFO">Fills the text 'This is a handson course about RobotFramework given by b.ignited' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_DESCRIPTION}</arg>
+<arg>txt=${description}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:47.698144" elapsed="1.014043"/>
+</kw>
+<kw name="Select Course Type" owner="trainingapp_page">
+<kw name="Click" owner="Browser">
+<msg time="2025-08-06T16:36:48.714330" level="INFO">Clicks the element 'id=radio-course-Discussion'.</msg>
+<arg>id=radio-course-${type}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:48.713556" elapsed="1.046652"/>
+</kw>
+<arg>${type}</arg>
+<status status="PASS" start="2025-08-06T16:36:48.712701" elapsed="1.047859"/>
+</kw>
+<kw name="Select Options By" owner="Browser">
+<msg time="2025-08-06T16:36:49.762024" level="INFO">Selects the option(s) Antwerpen by attribute SelectAttribute.value from element id=select-location.</msg>
+<arg>${CREATE_COURSE_LOCATION}</arg>
+<arg>value</arg>
+<arg>${location}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Selects options from select element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:49.760926" elapsed="1.037743"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:50.799948" level="INFO">Fills the text '2026-11-30' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_DATE}</arg>
+<arg>txt=${date}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:50.799046" elapsed="1.011903"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:51.812729" level="INFO">Fills the text '13:00' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_START}</arg>
+<arg>txt=${start}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:51.811415" elapsed="1.010413"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:52.823368" level="INFO">Fills the text '15:00' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_END}</arg>
+<arg>txt=${end}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:52.822385" elapsed="1.010396"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:53.834036" level="INFO">Fills the text 'Dieter' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_LECTUROR}</arg>
+<arg>txt=${teacher}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:53.833146" elapsed="1.011656"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:54.846475" level="INFO">Fills the text '+32474367236' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_PHONE}</arg>
+<arg>txt=${phone}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:54.845284" elapsed="1.011831"/>
+</kw>
+<kw name="Fill Text" owner="Browser">
+<msg time="2025-08-06T16:36:55.858714" level="INFO">Fills the text 'dieter@bignited.be' in the given field.</msg>
+<arg>selector=${CREATE_COURSE_EMAIL}</arg>
+<arg>txt=${email}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Clears and fills the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:55.857582" elapsed="1.012455"/>
+</kw>
+<kw name="Click" owner="Browser">
+<msg time="2025-08-06T16:36:56.871661" level="INFO">Clicks the element 'id=button-add-course'.</msg>
+<arg>${CREATE_COURSE_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2025-08-06T16:36:56.870497" elapsed="1.226749"/>
+</kw>
+<status status="PASS" start="2025-08-06T16:36:45.450904" elapsed="12.646628"/>
+</kw>
+<msg time="2025-08-06T16:36:58.111772" level="INFO">Switching context to context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc in CURRENT</msg>
+<msg time="2025-08-06T16:36:58.127317" level="INFO">Successfully changed active context: context=dd93728b-31aa-40f6-92f2-8d5dfa2650bc</msg>
+<msg time="2025-08-06T16:36:58.175130" level="INFO">Successfully closed Context</msg>
+<status status="PASS" start="2025-08-06T16:36:33.344801" elapsed="24.753186"/>
+</test>
+<status status="PASS" start="2025-08-06T16:36:33.097673" elapsed="25.079798"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Trainingapp.Ui" id="s1" pass="1" fail="0" skip="0">Trainingapp.Ui</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
